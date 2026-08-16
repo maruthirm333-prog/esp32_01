@@ -10,6 +10,6 @@ void loop()
   digitalWrite(led, HIGH);
   delay(1000);
 
-  digitalWrite(led, LOW);
+  digitalWrite(led, HIGH);
   delay(1000);
 }
